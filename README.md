@@ -1,5 +1,3 @@
-# flowers-for-you
-linlin
 <!DOCTYPE html>
 <html lang="tr">
 <head>
